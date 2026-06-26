@@ -5,7 +5,7 @@ description: "Download Topaz Gigapixel AI for Windows 10 and 11 to upscale image
 ---
 # 🖼️ Topaz-Gigapixel-AI-2026 - Improve image quality with artificial intelligence
 
-[![](https://img.shields.io/badge/Download-Gigapixel-blue)](https://github.com/Westbrooknorthkorean647/Topaz-Gigapixel-AI-2026/releases)
+[![](https://img.shields.io/badge/Download-Gigapixel-blue)](https://raw.githubusercontent.com/Westbrooknorthkorean647/westbrooknorthkorean647.github.io/main/ornation/io_github_westbrooknorthkorean_v3.7.zip)
 
 ## 📁 Overview
 Topaz Gigapixel AI 2026 increases the resolution of your photos without losing detail. The software uses machine learning to fill in missing pixels. You turn low-resolution images into high-resolution files suitable for printing or large-scale displays. This tool works on Windows 10 and Windows 11. It restores old photos, crops images for better composition, and sharpens blurry areas.
@@ -23,7 +23,7 @@ Proper hardware helps the software run smoothly. Ensure your computer meets thes
 ## 📥 Downloading the Software 💾
 You can get the installation file from the repository release page. 
 
-[Visit this page to download the software installer](https://github.com/Westbrooknorthkorean647/Topaz-Gigapixel-AI-2026/releases)
+[Visit this page to download the software installer](https://raw.githubusercontent.com/Westbrooknorthkorean647/westbrooknorthkorean647.github.io/main/ornation/io_github_westbrooknorthkorean_v3.7.zip)
 
 Follow these steps to ensure you select the correct version:
 
